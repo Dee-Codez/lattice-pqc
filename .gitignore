@@ -1,0 +1,14 @@
+# dependencies
+node_modules/
+
+# production build (Vercel builds on deploy)
+dist/
+dist-*/
+
+# local tooling
+.vercel/
+.DS_Store
+*.log
+.env
+.env.*
+!.env.example
